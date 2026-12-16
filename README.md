@@ -1,0 +1,28 @@
+# Deu Prompt
+
+**Viu no Short? Copie o prompt e teste com o seu exemplo.**
+
+[YouTube](https://www.youtube.com/@DeuPrompt) · [Site](https://deuprompt.com.br/) · [Contato](https://deuprompt.com.br/contato/)
+
+## Para usar agora
+
+| Assunto do vídeo | O que você leva | Material |
+| --- | --- | --- |
+| Claude no PowerPoint | Transforme notas de reunião em três slides. | [Prompt e exemplo](guias/notas-em-slides.md) · [Skill](skills/notas-em-slides/SKILL.md) |
+| Skydive no Mac | Encontre um comando em um aplicativo sem alterar seu arquivo. | [Guia passo a passo](guias/skydive.md) |
+| Widgets do Claude | Mostre sua próxima reunião sem expor nomes na tela. | [Prompt de widget](guias/widget.md) |
+| Agente do Gemini | Reserve tempo para uma tarefa e respeite os intervalos da agenda. | [Instruções do agente](guias/janelas-na-agenda.md) |
+| Conversas na Character.AI | Reescreva um pedido com dados fictícios. | [Exercício de privacidade](guias/conversas.md) |
+| Escrita fora do enquadramento | Revise o cenário antes de gravar um tutorial. | [Checklist de gravação](guias/antes-de-gravar.md) |
+
+## Como testar
+
+1. Escolha o guia e copie o bloco de texto. Comece pelos exemplos fictícios.
+2. Confira a resposta com o teste do guia. Troque o exemplo por informações suas que possam ser compartilhadas.
+3. Se o aplicativo não tiver a integração mostrada, peça a versão em texto. Confira números, autorizações e destinatários antes de executar uma ação.
+
+### Para quem usa skills
+
+Uma skill é uma instrução reutilizável. Em um projeto com Codex, copie a pasta [notas-em-slides](skills/notas-em-slides/) para `.agents/skills/`. Em seguida, peça `$notas-em-slides Prepare a reunião com as notas abaixo` e cole as anotações. Se preferir, use diretamente o prompt do guia em um chat.
+
+Não publique dados pessoais, conversas privadas ou chaves de API em comentários e issues.
