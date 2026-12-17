@@ -1,7 +1,6 @@
 # Como dar memória ao seu projeto com o Graphify
 
-O Graphify MCP consulta símbolos e relações do código indexado sem abrir o repositório inteiro. O servidor usa a sua conta do GitLab para confirmar o que você pode ler e guarda a memória por projeto e por revisão. [Conheça o projeto Graphify](https://github.com/Graphify-Labs/graphify) e o [repositório graphify-mcp](https://git.prodam.am.gov.br/gsist/darqq/graphify-mcp).
-
+O Graphify MCP consulta símbolos e relações do código indexado sem abrir o repositório inteiro. O servidor usa a sua conta do GitLab para confirmar o que você pode ler e guarda a memória por projeto e por revisão. [Conheça o projeto Graphify](https://github.com/Graphify-Labs/graphify)
 ## Copie e troque os campos
 
 No PowerShell 7.1 ou superior, carregue seu token pessoal do GitLab com escopo `read_repository` usando `$env:GRAPHIFY_MCP_SESSION = Read-Host 'Token pessoal do GitLab PRODAM' -MaskInput` e abra o cliente nesse mesmo terminal. Substitua `<ID_DO_PROJETO>` pelo ID numérico do projeto no GitLab. Ajuste a branch e o arquivo de verificação se não usar `main` e `README.md`.
