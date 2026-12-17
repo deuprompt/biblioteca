@@ -14,6 +14,7 @@
 | Agente do Gemini | Reserve tempo para uma tarefa e respeite os intervalos da agenda. | [Instruções do agente](guias/janelas-na-agenda.md) |
 | Conversas na Character.AI | Reescreva um pedido com dados fictícios. | [Exercício de privacidade](guias/conversas.md) |
 | Escrita fora do enquadramento | Revise o cenário antes de gravar um tutorial. | [Checklist de gravação](guias/antes-de-gravar.md) |
+| Graphify no projeto | Configure a memória do projeto e indexe a revisão no Graphify. | [Prompt e exemplo](guias/memoria-no-graphify.md) · [Skill](skills/memoria-no-graphify/SKILL.md) |
 
 ## Como testar
 
