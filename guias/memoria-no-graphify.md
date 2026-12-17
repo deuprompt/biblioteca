@@ -4,13 +4,7 @@ O Graphify MCP consulta símbolos e relações do código indexado sem abrir o r
 
 ## Copie e troque os campos
 
-No PowerShell 7.1 ou superior, carregue seu token pessoal do GitLab com escopo `read_repository` e abra o cliente nesse mesmo terminal.
-
-```powershell
-$env:GRAPHIFY_MCP_SESSION = Read-Host 'Token pessoal do GitLab PRODAM' -MaskInput
-```
-
-Substitua `<ID_DO_PROJETO>` pelo ID numérico do projeto no GitLab. Ajuste a branch e o arquivo de verificação se não usar `main` e `README.md`.
+No PowerShell 7.1 ou superior, carregue seu token pessoal do GitLab com escopo `read_repository` usando `$env:GRAPHIFY_MCP_SESSION = Read-Host 'Token pessoal do GitLab PRODAM' -MaskInput` e abra o cliente nesse mesmo terminal. Substitua `<ID_DO_PROJETO>` pelo ID numérico do projeto no GitLab. Ajuste a branch e o arquivo de verificação se não usar `main` e `README.md`.
 
 ```text
 Quero configurar o Graphify MCP neste cliente e conferir a memória do projeto <ID_DO_PROJETO>, branch main, arquivo README.md.
