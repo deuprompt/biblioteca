@@ -6,7 +6,7 @@ Comece sem conectar a agenda. Peça uma prévia com estes dados fictícios.
 
 ```text
 Crie um widget compacto para a próxima reunião do dia.
-Use apenas estes eventos de teste. Agora são 14h10 em Manaus.
+Use apenas estes eventos de teste. Agora são 14h10 no horário local.
 
 09h00–09h30 • encerrada
 14h30–15h00 • confirmada

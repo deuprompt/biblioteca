@@ -6,7 +6,7 @@ Experimente primeiro com a agenda fictícia a seguir. O exercício também funci
 
 ```text
 Atue como assistente de planejamento. Encontre duas opções de 45 minutos
-para revisar uma apresentação, entre 9h e 12h de Manaus.
+para revisar uma apresentação, entre 9h e 12h, no horário local.
 Deixe dez minutos livres antes e depois de cada reunião.
 Considere ocupado apenas o que estiver listado. Não abra minha agenda,
 não crie eventos, não envie convites e não cancele compromissos.
