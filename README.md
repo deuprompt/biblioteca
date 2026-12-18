@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Graphify e MCP no Windows — como detectar um mapa desatualizado | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/0a85f938a1681df9.md) |
 | Graphify na prática — teste o limite de aprovação | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/11ba5edcdb62e556.md) |
 | Graphify para pequenas empresas | Descubra quem aprova uma troca de R$ 280 e confirme a regra. | [Prompt e exemplo](guias/memoria-no-graphify.md) · [Dois servidores MCP](mcps/loja/README.md) · [Skill de consulta](skills/memoria-no-graphify/SKILL.md) · [Skill de conferência](skills/conferir-memoria/SKILL.md) |
 | Claude no PowerPoint | Transforme notas de reunião em três slides. | [Prompt e exemplo](guias/notas-em-slides.md) · [Skill](skills/notas-em-slides/SKILL.md) |
