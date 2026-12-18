@@ -8,13 +8,13 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Graphify para pequenas empresas | Descubra quem aprova uma troca de R$ 280 e confirme a regra. | [Prompt e exemplo](guias/memoria-no-graphify.md) · [Dois servidores MCP](mcps/loja/README.md) · [Skill de consulta](skills/memoria-no-graphify/SKILL.md) · [Skill de conferência](skills/conferir-memoria/SKILL.md) |
 | Claude no PowerPoint | Transforme notas de reunião em três slides. | [Prompt e exemplo](guias/notas-em-slides.md) · [Skill](skills/notas-em-slides/SKILL.md) |
 | Skydive no Mac | Encontre um comando em um aplicativo sem alterar seu arquivo. | [Guia passo a passo](guias/skydive.md) |
 | Widgets do Claude | Mostre sua próxima reunião sem expor nomes na tela. | [Prompt de widget](guias/widget.md) |
 | Agente do Gemini | Reserve tempo para uma tarefa e respeite os intervalos da agenda. | [Instruções do agente](guias/janelas-na-agenda.md) |
 | Conversas na Character.AI | Reescreva um pedido com dados fictícios. | [Exercício de privacidade](guias/conversas.md) |
 | Escrita fora do enquadramento | Revise o cenário antes de gravar um tutorial. | [Checklist de gravação](guias/antes-de-gravar.md) |
-| Graphify no projeto | Configure a memória do projeto e indexe a revisão no Graphify. | [Prompt e exemplo](guias/memoria-no-graphify.md) · [Skill](skills/memoria-no-graphify/SKILL.md) |
 
 ## Como testar
 

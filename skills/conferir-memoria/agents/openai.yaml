@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conferir memória da loja"
+  short_description: "Confira limites e fontes das trocas fictícias"
+  default_prompt: "Use $conferir-memoria para conferir a política de trocas nos limites de valor."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memória no Graphify"
+  short_description: "Consulte as regras da loja com fontes verificáveis"
+  default_prompt: "Use $memoria-no-graphify para descobrir quem aprova uma troca de R$ 280."

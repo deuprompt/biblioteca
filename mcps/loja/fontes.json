@@ -1,0 +1,19 @@
+{
+  "TRO-01": {
+    "assunto": "Troca por preferência",
+    "regra": "Nesta loja fictícia, para troca por preferência de uma compra presencial, peça o comprovante de compra e uma foto da etiqueta. Para saber quem aprova, consulte ALC-02.",
+    "relacoes": {
+      "ALC-02": "consulta",
+      "comprovante": "exige",
+      "etiqueta": "exige"
+    }
+  },
+  "ALC-02": {
+    "assunto": "Limites de aprovação",
+    "regra": "Para uma troca por preferência em loja física, o atendimento aprova valores positivos de até R$ 250,00 inclusive. Acima de R$ 250,00 a aprovação é da gerência.",
+    "relacoes": {
+      "atendimento": "até R$ 250,00",
+      "gerencia": "acima de R$ 250,00"
+    }
+  }
+}
