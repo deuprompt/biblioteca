@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Compare duas respostas e estime o custo em tokens | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/2ec8dfa505c8b0a9.md) |
 | Tarefa de leitura crítica sobre agente de IA em apps de mensagem | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/31d1c398bdf4c60e.md) |
 | Graphify e MCP no Windows — como detectar um mapa desatualizado | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/0a85f938a1681df9.md) |
 | Graphify na prática — teste o limite de aprovação | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/11ba5edcdb62e556.md) |
