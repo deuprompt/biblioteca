@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Especificar um objeto imprimível em 3D a partir de texto | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/a7858bbe97a0dd3f.md) |
 | Simule a decisão de um data center sob regras incompletas | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/bd8f16d0d4205175.md) |
 | Compare duas respostas e estime o custo em tokens | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/2ec8dfa505c8b0a9.md) |
 | Tarefa de leitura crítica sobre agente de IA em apps de mensagem | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/31d1c398bdf4c60e.md) |
