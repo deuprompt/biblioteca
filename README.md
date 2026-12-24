@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Rust com IA — Ponha o teste da IA à prova | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/df536e86e3667dfd.md) |
 | Roteiro de escolha de modelo para uma tarefa com gráfico | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/f456c7dcecff4dbf.md) |
 | Simule um plano de contingência para janelas de lançamento | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/c224e42da3ae8746.md) |
 | Especificar um objeto imprimível em 3D a partir de texto | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/a7858bbe97a0dd3f.md) |
