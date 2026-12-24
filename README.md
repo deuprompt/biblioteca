@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Rust com IA — 1/5 · Como pedir à IA um projeto Rust que dá para testar | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/572fa9978c1ab561.md) |
 | Rust com IA — Conte só os arquivos do projeto | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/8505fcc564baa839.md) |
 | Rust com IA — Ponha o teste da IA à prova | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/df536e86e3667dfd.md) |
 | Roteiro de escolha de modelo para uma tarefa com gráfico | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/f456c7dcecff4dbf.md) |
