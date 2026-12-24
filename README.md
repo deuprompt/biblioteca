@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Rust com IA — 5/5 · Um prompt para provar que a correção em Rust funciona | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/eea6b978eaa08d0d.md) |
 | Rust com IA — 4/5 · Como limitar o que um agente pode executar em Rust | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/c854db09bfc46c77.md) |
 | Rust com IA — 3/5 · Arquivo sumiu? Um prompt para tratar erros em Rust | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/2a651eee239ecc84.md) |
 | Rust com IA — 2/5 · A IA sugeriu clone() em Rust? Faça esta pergunta | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/248ad9737b8bf20e.md) |
