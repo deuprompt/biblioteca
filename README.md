@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Rust com IA na prática: crie o cargo-lens do zero e teste com DeepSeek | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/796d3492c5e66a30.md) |
 | Rust com IA — 5/5 · Um prompt para provar que a correção em Rust funciona | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/eea6b978eaa08d0d.md) |
 | Rust com IA — 4/5 · Como limitar o que um agente pode executar em Rust | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/c854db09bfc46c77.md) |
 | Rust com IA — 3/5 · Arquivo sumiu? Um prompt para tratar erros em Rust | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/2a651eee239ecc84.md) |
