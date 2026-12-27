@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Auditoria de tráfego e resumos de IA para um site fictício | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/de1d7ffe0e221fca.md) |
 | A IA lembra da regra da cafeteria? | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/ac56b2e98e8ef320.md) |
 | Rust com IA na prática: crie o cargo-lens do zero e teste com DeepSeek | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/796d3492c5e66a30.md) |
 | Rust com IA — 5/5 · Um prompt para provar que a correção em Rust funciona | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/eea6b978eaa08d0d.md) |
