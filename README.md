@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Monte um quadro de transparência para apps que coletam dados do dispositivo | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/1d6b105267b6b184.md) |
 | Como testar se um aviso de gravação é perceptível | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/e13ae5f369a3d22f.md) |
 | Auditoria de tráfego e resumos de IA para um site fictício | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/de1d7ffe0e221fca.md) |
 | A IA lembra da regra da cafeteria? | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/ac56b2e98e8ef320.md) |
