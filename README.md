@@ -8,6 +8,16 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Cadê o zero? Três dicas de prompt para corrigir código com IA | Preserve a nota zero ao filtrar uma lista em Python. | [Abrir prompt](guias/ia-na-pratica-01.md) |
+| Como reduzir respostas inventadas pela IA com um pedido de evidência | Peça evidências antes de aceitar uma resposta sobre o horário de uma loja. | [Abrir prompt](guias/ia-na-pratica-02.md) |
+| Como pedir à IA uma explicação útil para um erro de código | Investigue um KeyError antes de mudar o código. | [Abrir prompt](guias/ia-na-pratica-03.md) |
+| Como pedir uma revisão de código com IA que mostra o bug | Encontre um erro no limite de idade com um caso de teste. | [Abrir prompt](guias/ia-na-pratica-04.md) |
+| Faça a IA perguntar antes de executar uma tarefa | Planeje a organização das fotos antes de mover arquivos. | [Abrir prompt](guias/ia-na-pratica-05.md) |
+| Como enxugar um prompt sem perder requisitos importantes | Encurte um aviso mantendo o preço e a data. | [Abrir prompt](guias/ia-na-pratica-06.md) |
+| Mostre um exemplo para a IA acertar o formato | Mostre uma linha de exemplo para organizar uma feira escolar. | [Abrir prompt](guias/ia-na-pratica-07.md) |
+| Pare de reescrever comunicados do zero | Crie um modelo de aviso de manutenção para a equipe. | [Abrir prompt](guias/ia-na-pratica-08.md) |
+| Transforme reclamações em prioridades com um prompt | Compare popularidade e gravidade ao analisar comentários de clientes. | [Abrir prompt](guias/ia-na-pratica-09.md) |
+| Como pedir à IA um teste sem enviar um e-mail de verdade | Simule um serviço de e-mail em um teste unitário com Python. | [Abrir prompt](guias/ia-na-pratica-10.md) |
 | Monte um quadro de transparência para apps que coletam dados do dispositivo | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/1d6b105267b6b184.md) |
 | Como testar se um aviso de gravação é perceptível | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/e13ae5f369a3d22f.md) |
 | Auditoria de tráfego e resumos de IA para um site fictício | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/de1d7ffe0e221fca.md) |
