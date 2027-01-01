@@ -8,6 +8,7 @@
 
 | Assunto do vídeo | O que você leva | Material |
 | --- | --- | --- |
+| Analise criticamente uma fala sobre IA e trabalho | Exercício com exemplo e resultado esperado. | [Abrir prompt](guias/30c41f5c62ad0e87.md) |
 | Cadê o zero? Três dicas de prompt para corrigir código com IA | Preserve a nota zero ao filtrar uma lista em Python. | [Abrir prompt](guias/ia-na-pratica-01.md) |
 | Como reduzir respostas inventadas pela IA com um pedido de evidência | Peça evidências antes de aceitar uma resposta sobre o horário de uma loja. | [Abrir prompt](guias/ia-na-pratica-02.md) |
 | Como pedir à IA uma explicação útil para um erro de código | Investigue um KeyError antes de mudar o código. | [Abrir prompt](guias/ia-na-pratica-03.md) |
